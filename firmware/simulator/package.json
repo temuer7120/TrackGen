@@ -1,0 +1,20 @@
+{
+  "name": "orbital-wind-turbine-simulator",
+  "version": "1.0.0",
+  "description": "轨道式风力发电机系统模拟器",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "sim": "node server.js"
+  },
+  "keywords": [
+    "wind-turbine",
+    "simulation",
+    "iot"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.14.0"
+  }
+}

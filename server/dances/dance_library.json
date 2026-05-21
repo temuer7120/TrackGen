@@ -1,0 +1,577 @@
+{
+  "version": "1.0",
+  "description": "轨道式风力发电机舞蹈动作库",
+  "blade_count": 20,
+  "blade_angle_range": [-1800, 1800],
+  "axis_angle_range": [-300, 300],
+  "dances": [
+    {
+      "id": 1,
+      "name": "波浪",
+      "description": "从1到N依次摆动，形成波浪效果",
+      "repeat": 3,
+      "frames": [
+        {
+          "id": 0,
+          "duration_ms": 500,
+          "easing": "ease-in-out",
+          "blades": [
+            {"id": 1, "blade_angle": 300, "axis_angle": 150},
+            {"id": 2, "blade_angle": 150, "axis_angle": 75},
+            {"id": 3, "blade_angle": 0, "axis_angle": 0},
+            {"id": 4, "blade_angle": -150, "axis_angle": -75},
+            {"id": 5, "blade_angle": -300, "axis_angle": -150}
+          ]
+        },
+        {
+          "id": 1,
+          "duration_ms": 500,
+          "easing": "ease-in-out",
+          "blades": [
+            {"id": 1, "blade_angle": 150, "axis_angle": 75},
+            {"id": 2, "blade_angle": 0, "axis_angle": 0},
+            {"id": 3, "blade_angle": -150, "axis_angle": -75},
+            {"id": 4, "blade_angle": -300, "axis_angle": -150},
+            {"id": 5, "blade_angle": -150, "axis_angle": -75}
+          ]
+        },
+        {
+          "id": 2,
+          "duration_ms": 500,
+          "easing": "ease-in-out",
+          "blades": [
+            {"id": 1, "blade_angle": 0, "axis_angle": 0},
+            {"id": 2, "blade_angle": -150, "axis_angle": -75},
+            {"id": 3, "blade_angle": -300, "axis_angle": -150},
+            {"id": 4, "blade_angle": -150, "axis_angle": -75},
+            {"id": 5, "blade_angle": 0, "axis_angle": 0}
+          ]
+        },
+        {
+          "id": 3,
+          "duration_ms": 500,
+          "easing": "ease-in-out",
+          "blades": [
+            {"id": 1, "blade_angle": -150, "axis_angle": -75},
+            {"id": 2, "blade_angle": -300, "axis_angle": -150},
+            {"id": 3, "blade_angle": -150, "axis_angle": -75},
+            {"id": 4, "blade_angle": 0, "axis_angle": 0},
+            {"id": 5, "blade_angle": 150, "axis_angle": 75}
+          ]
+        },
+        {
+          "id": 4,
+          "duration_ms": 500,
+          "easing": "ease-in-out",
+          "blades": [
+            {"id": 1, "blade_angle": -300, "axis_angle": -150},
+            {"id": 2, "blade_angle": -150, "axis_angle": -75},
+            {"id": 3, "blade_angle": 0, "axis_angle": 0},
+            {"id": 4, "blade_angle": 150, "axis_angle": 75},
+            {"id": 5, "blade_angle": 300, "axis_angle": 150}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "同步",
+      "description": "所有叶片同步同角度摆动",
+      "repeat": 5,
+      "frames": [
+        {
+          "id": 0,
+          "duration_ms": 1000,
+          "easing": "ease-in-out",
+          "blades": [
+            {"id": 1, "blade_angle": 450, "axis_angle": 225},
+            {"id": 2, "blade_angle": 450, "axis_angle": 225},
+            {"id": 3, "blade_angle": 450, "axis_angle": 225},
+            {"id": 4, "blade_angle": 450, "axis_angle": 225},
+            {"id": 5, "blade_angle": 450, "axis_angle": 225}
+          ]
+        },
+        {
+          "id": 1,
+          "duration_ms": 1000,
+          "easing": "ease-in-out",
+          "blades": [
+            {"id": 1, "blade_angle": 0, "axis_angle": 0},
+            {"id": 2, "blade_angle": 0, "axis_angle": 0},
+            {"id": 3, "blade_angle": 0, "axis_angle": 0},
+            {"id": 4, "blade_angle": 0, "axis_angle": 0},
+            {"id": 5, "blade_angle": 0, "axis_angle": 0}
+          ]
+        },
+        {
+          "id": 2,
+          "duration_ms": 1000,
+          "easing": "ease-in-out",
+          "blades": [
+            {"id": 1, "blade_angle": -450, "axis_angle": -225},
+            {"id": 2, "blade_angle": -450, "axis_angle": -225},
+            {"id": 3, "blade_angle": -450, "axis_angle": -225},
+            {"id": 4, "blade_angle": -450, "axis_angle": -225},
+            {"id": 5, "blade_angle": -450, "axis_angle": -225}
+          ]
+        },
+        {
+          "id": 3,
+          "duration_ms": 1000,
+          "easing": "ease-in-out",
+          "blades": [
+            {"id": 1, "blade_angle": 0, "axis_angle": 0},
+            {"id": 2, "blade_angle": 0, "axis_angle": 0},
+            {"id": 3, "blade_angle": 0, "axis_angle": 0},
+            {"id": 4, "blade_angle": 0, "axis_angle": 0},
+            {"id": 5, "blade_angle": 0, "axis_angle": 0}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "拍手",
+      "description": "相邻叶片对面摆动，形成拍手效果",
+      "repeat": 3,
+      "frames": [
+        {
+          "id": 0,
+          "duration_ms": 400,
+          "easing": "ease-in-out",
+          "blades": [
+            {"id": 1, "blade_angle": 600, "axis_angle": 300},
+            {"id": 2, "blade_angle": -600, "axis_angle": -300},
+            {"id": 3, "blade_angle": 600, "axis_angle": 300},
+            {"id": 4, "blade_angle": -600, "axis_angle": -300},
+            {"id": 5, "blade_angle": 600, "axis_angle": 300}
+          ]
+        },
+        {
+          "id": 1,
+          "duration_ms": 400,
+          "easing": "ease-in-out",
+          "blades": [
+            {"id": 1, "blade_angle": -600, "axis_angle": -300},
+            {"id": 2, "blade_angle": 600, "axis_angle": 300},
+            {"id": 3, "blade_angle": -600, "axis_angle": -300},
+            {"id": 4, "blade_angle": 600, "axis_angle": 300},
+            {"id": 5, "blade_angle": -600, "axis_angle": -300}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "旋转",
+      "description": "叶片依次旋转，形成漩涡效果",
+      "repeat": 2,
+      "frames": [
+        {
+          "id": 0,
+          "duration_ms": 200,
+          "easing": "linear",
+          "blades": [
+            {"id": 1, "blade_angle": 180, "axis_angle": 90},
+            {"id": 2, "blade_angle": 0, "axis_angle": 0},
+            {"id": 3, "blade_angle": 0, "axis_angle": 0},
+            {"id": 4, "blade_angle": 0, "axis_angle": 0},
+            {"id": 5, "blade_angle": 0, "axis_angle": 0}
+          ]
+        },
+        {
+          "id": 1,
+          "duration_ms": 200,
+          "easing": "linear",
+          "blades": [
+            {"id": 1, "blade_angle": 360, "axis_angle": 180},
+            {"id": 2, "blade_angle": 180, "axis_angle": 90},
+            {"id": 3, "blade_angle": 0, "axis_angle": 0},
+            {"id": 4, "blade_angle": 0, "axis_angle": 0},
+            {"id": 5, "blade_angle": 0, "axis_angle": 0}
+          ]
+        },
+        {
+          "id": 2,
+          "duration_ms": 200,
+          "easing": "linear",
+          "blades": [
+            {"id": 1, "blade_angle": 540, "axis_angle": 270},
+            {"id": 2, "blade_angle": 360, "axis_angle": 180},
+            {"id": 3, "blade_angle": 180, "axis_angle": 90},
+            {"id": 4, "blade_angle": 0, "axis_angle": 0},
+            {"id": 5, "blade_angle": 0, "axis_angle": 0}
+          ]
+        },
+        {
+          "id": 3,
+          "duration_ms": 200,
+          "easing": "linear",
+          "blades": [
+            {"id": 1, "blade_angle": 720, "axis_angle": 360},
+            {"id": 2, "blade_angle": 540, "axis_angle": 270},
+            {"id": 3, "blade_angle": 360, "axis_angle": 180},
+            {"id": 4, "blade_angle": 180, "axis_angle": 90},
+            {"id": 5, "blade_angle": 0, "axis_angle": 0}
+          ]
+        },
+        {
+          "id": 4,
+          "duration_ms": 200,
+          "easing": "linear",
+          "blades": [
+            {"id": 1, "blade_angle": 900, "axis_angle": 450},
+            {"id": 2, "blade_angle": 720, "axis_angle": 360},
+            {"id": 3, "blade_angle": 540, "axis_angle": 270},
+            {"id": 4, "blade_angle": 360, "axis_angle": 180},
+            {"id": 5, "blade_angle": 180, "axis_angle": 90}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "心形",
+      "description": "叶片摆动形成心形图案",
+      "repeat": 3,
+      "frames": [
+        {
+          "id": 0,
+          "duration_ms": 1000,
+          "easing": "ease-in-out",
+          "blades": [
+            {"id": 1, "blade_angle": 0, "axis_angle": 0},
+            {"id": 2, "blade_angle": 200, "axis_angle": 100},
+            {"id": 3, "blade_angle": 400, "axis_angle": 200},
+            {"id": 4, "blade_angle": 400, "axis_angle": 200},
+            {"id": 5, "blade_angle": 200, "axis_angle": 100}
+          ]
+        },
+        {
+          "id": 1,
+          "duration_ms": 1000,
+          "easing": "ease-in-out",
+          "blades": [
+            {"id": 1, "blade_angle": -200, "axis_angle": -100},
+            {"id": 2, "blade_angle": 0, "axis_angle": 0},
+            {"id": 3, "blade_angle": 200, "axis_angle": 100},
+            {"id": 4, "blade_angle": 0, "axis_angle": 0},
+            {"id": 5, "blade_angle": -200, "axis_angle": -100}
+          ]
+        },
+        {
+          "id": 2,
+          "duration_ms": 1000,
+          "easing": "ease-in-out",
+          "blades": [
+            {"id": 1, "blade_angle": -400, "axis_angle": -200},
+            {"id": 2, "blade_angle": -200, "axis_angle": -100},
+            {"id": 3, "blade_angle": 0, "axis_angle": 0},
+            {"id": 4, "blade_angle": -200, "axis_angle": -100},
+            {"id": 5, "blade_angle": -400, "axis_angle": -200}
+          ]
+        },
+        {
+          "id": 3,
+          "duration_ms": 1000,
+          "easing": "ease-in-out",
+          "blades": [
+            {"id": 1, "blade_angle": -200, "axis_angle": -100},
+            {"id": 2, "blade_angle": 0, "axis_angle": 0},
+            {"id": 3, "blade_angle": 200, "axis_angle": 100},
+            {"id": 4, "blade_angle": 0, "axis_angle": 0},
+            {"id": 5, "blade_angle": -200, "axis_angle": -100}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "圆形",
+      "description": "叶片摆动形成同心圆图案",
+      "repeat": 3,
+      "frames": [
+        {
+          "id": 0,
+          "duration_ms": 800,
+          "easing": "linear",
+          "blades": [
+            {"id": 1, "blade_angle": 0, "axis_angle": 0},
+            {"id": 2, "blade_angle": 72, "axis_angle": 36},
+            {"id": 3, "blade_angle": 144, "axis_angle": 72},
+            {"id": 4, "blade_angle": 216, "axis_angle": 108},
+            {"id": 5, "blade_angle": 288, "axis_angle": 144}
+          ]
+        },
+        {
+          "id": 1,
+          "duration_ms": 800,
+          "easing": "linear",
+          "blades": [
+            {"id": 1, "blade_angle": 72, "axis_angle": 36},
+            {"id": 2, "blade_angle": 144, "axis_angle": 72},
+            {"id": 3, "blade_angle": 216, "axis_angle": 108},
+            {"id": 4, "blade_angle": 288, "axis_angle": 144},
+            {"id": 5, "blade_angle": 360, "axis_angle": 180}
+          ]
+        },
+        {
+          "id": 2,
+          "duration_ms": 800,
+          "easing": "linear",
+          "blades": [
+            {"id": 1, "blade_angle": 144, "axis_angle": 72},
+            {"id": 2, "blade_angle": 216, "axis_angle": 108},
+            {"id": 3, "blade_angle": 288, "axis_angle": 144},
+            {"id": 4, "blade_angle": 360, "axis_angle": 180},
+            {"id": 5, "blade_angle": 432, "axis_angle": 216}
+          ]
+        },
+        {
+          "id": 3,
+          "duration_ms": 800,
+          "easing": "linear",
+          "blades": [
+            {"id": 1, "blade_angle": 216, "axis_angle": 108},
+            {"id": 2, "blade_angle": 288, "axis_angle": 144},
+            {"id": 3, "blade_angle": 360, "axis_angle": 180},
+            {"id": 4, "blade_angle": 432, "axis_angle": 216},
+            {"id": 5, "blade_angle": 504, "axis_angle": 252}
+          ]
+        },
+        {
+          "id": 4,
+          "duration_ms": 800,
+          "easing": "linear",
+          "blades": [
+            {"id": 1, "blade_angle": 288, "axis_angle": 144},
+            {"id": 2, "blade_angle": 360, "axis_angle": 180},
+            {"id": 3, "blade_angle": 432, "axis_angle": 216},
+            {"id": 4, "blade_angle": 504, "axis_angle": 252},
+            {"id": 5, "blade_angle": 576, "axis_angle": 288}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "招手",
+      "description": "叶片左右摆动，模拟招手",
+      "repeat": 5,
+      "frames": [
+        {
+          "id": 0,
+          "duration_ms": 300,
+          "easing": "ease-out",
+          "blades": [
+            {"id": 1, "blade_angle": -300, "axis_angle": -150},
+            {"id": 2, "blade_angle": -300, "axis_angle": -150},
+            {"id": 3, "blade_angle": -300, "axis_angle": -150},
+            {"id": 4, "blade_angle": -300, "axis_angle": -150},
+            {"id": 5, "blade_angle": -300, "axis_angle": -150}
+          ]
+        },
+        {
+          "id": 1,
+          "duration_ms": 300,
+          "easing": "ease-in-out",
+          "blades": [
+            {"id": 1, "blade_angle": 0, "axis_angle": 0},
+            {"id": 2, "blade_angle": 0, "axis_angle": 0},
+            {"id": 3, "blade_angle": 0, "axis_angle": 0},
+            {"id": 4, "blade_angle": 0, "axis_angle": 0},
+            {"id": 5, "blade_angle": 0, "axis_angle": 0}
+          ]
+        },
+        {
+          "id": 2,
+          "duration_ms": 300,
+          "easing": "ease-in-out",
+          "blades": [
+            {"id": 1, "blade_angle": 300, "axis_angle": 150},
+            {"id": 2, "blade_angle": 300, "axis_angle": 150},
+            {"id": 3, "blade_angle": 300, "axis_angle": 150},
+            {"id": 4, "blade_angle": 300, "axis_angle": 150},
+            {"id": 5, "blade_angle": 300, "axis_angle": 150}
+          ]
+        },
+        {
+          "id": 3,
+          "duration_ms": 300,
+          "easing": "ease-in",
+          "blades": [
+            {"id": 1, "blade_angle": 0, "axis_angle": 0},
+            {"id": 2, "blade_angle": 0, "axis_angle": 0},
+            {"id": 3, "blade_angle": 0, "axis_angle": 0},
+            {"id": 4, "blade_angle": 0, "axis_angle": 0},
+            {"id": 5, "blade_angle": 0, "axis_angle": 0}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "呼吸",
+      "description": "缓慢同步起伏，模拟呼吸",
+      "repeat": 4,
+      "frames": [
+        {
+          "id": 0,
+          "duration_ms": 1500,
+          "easing": "ease-in-out",
+          "blades": [
+            {"id": 1, "blade_angle": 0, "axis_angle": 0},
+            {"id": 2, "blade_angle": 0, "axis_angle": 0},
+            {"id": 3, "blade_angle": 0, "axis_angle": 0},
+            {"id": 4, "blade_angle": 0, "axis_angle": 0},
+            {"id": 5, "blade_angle": 0, "axis_angle": 0}
+          ]
+        },
+        {
+          "id": 1,
+          "duration_ms": 1500,
+          "easing": "ease-in-out",
+          "blades": [
+            {"id": 1, "blade_angle": 150, "axis_angle": 75},
+            {"id": 2, "blade_angle": 150, "axis_angle": 75},
+            {"id": 3, "blade_angle": 150, "axis_angle": 75},
+            {"id": 4, "blade_angle": 150, "axis_angle": 75},
+            {"id": 5, "blade_angle": 150, "axis_angle": 75}
+          ]
+        },
+        {
+          "id": 2,
+          "duration_ms": 1500,
+          "easing": "ease-in-out",
+          "blades": [
+            {"id": 1, "blade_angle": 300, "axis_angle": 150},
+            {"id": 2, "blade_angle": 300, "axis_angle": 150},
+            {"id": 3, "blade_angle": 300, "axis_angle": 150},
+            {"id": 4, "blade_angle": 300, "axis_angle": 150},
+            {"id": 5, "blade_angle": 300, "axis_angle": 150}
+          ]
+        },
+        {
+          "id": 3,
+          "duration_ms": 1500,
+          "easing": "ease-in-out",
+          "blades": [
+            {"id": 1, "blade_angle": 150, "axis_angle": 75},
+            {"id": 2, "blade_angle": 150, "axis_angle": 75},
+            {"id": 3, "blade_angle": 150, "axis_angle": 75},
+            {"id": 4, "blade_angle": 150, "axis_angle": 75},
+            {"id": 5, "blade_angle": 150, "axis_angle": 75}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "闪烁",
+      "description": "快速切换角度，形成闪烁效果",
+      "repeat": 10,
+      "frames": [
+        {
+          "id": 0,
+          "duration_ms": 150,
+          "easing": "linear",
+          "blades": [
+            {"id": 1, "blade_angle": 600, "axis_angle": 300},
+            {"id": 2, "blade_angle": -600, "axis_angle": -300},
+            {"id": 3, "blade_angle": 600, "axis_angle": 300},
+            {"id": 4, "blade_angle": -600, "axis_angle": -300},
+            {"id": 5, "blade_angle": 600, "axis_angle": 300}
+          ]
+        },
+        {
+          "id": 1,
+          "duration_ms": 150,
+          "easing": "linear",
+          "blades": [
+            {"id": 1, "blade_angle": -600, "axis_angle": -300},
+            {"id": 2, "blade_angle": 600, "axis_angle": 300},
+            {"id": 3, "blade_angle": -600, "axis_angle": -300},
+            {"id": 4, "blade_angle": 600, "axis_angle": 300},
+            {"id": 5, "blade_angle": -600, "axis_angle": -300}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "随机",
+      "description": "随机角度变化",
+      "repeat": 5,
+      "frames": [
+        {
+          "id": 0,
+          "duration_ms": 500,
+          "easing": "ease-in-out",
+          "blades": [
+            {"id": 1, "blade_angle": 450, "axis_angle": 225},
+            {"id": 2, "blade_angle": -300, "axis_angle": -150},
+            {"id": 3, "blade_angle": 600, "axis_angle": 300},
+            {"id": 4, "blade_angle": -150, "axis_angle": -75},
+            {"id": 5, "blade_angle": 200, "axis_angle": 100}
+          ]
+        },
+        {
+          "id": 1,
+          "duration_ms": 500,
+          "easing": "ease-in-out",
+          "blades": [
+            {"id": 1, "blade_angle": -200, "axis_angle": -100},
+            {"id": 2, "blade_angle": 500, "axis_angle": 250},
+            {"id": 3, "blade_angle": -400, "axis_angle": -200},
+            {"id": 4, "blade_angle": 300, "axis_angle": 150},
+            {"id": 5, "blade_angle": -500, "axis_angle": -250}
+          ]
+        },
+        {
+          "id": 2,
+          "duration_ms": 500,
+          "easing": "ease-in-out",
+          "blades": [
+            {"id": 1, "blade_angle": 100, "axis_angle": 50},
+            {"id": 2, "blade_angle": -600, "axis_angle": -300},
+            {"id": 3, "blade_angle": 200, "axis_angle": 100},
+            {"id": 4, "blade_angle": -300, "axis_angle": -150},
+            {"id": 5, "blade_angle": 400, "axis_angle": 200}
+          ]
+        }
+      ]
+    }
+  ],
+  "sequences": [
+    {
+      "id": 1,
+      "name": "演示序列",
+      "description": "展示多种舞蹈动作",
+      "dances": [
+        {"id": 1, "repeat": 2},
+        {"id": 2, "repeat": 2},
+        {"id": 3, "repeat": 2},
+        {"id": 7, "repeat": 3}
+      ]
+    },
+    {
+      "id": 2,
+      "name": "波浪序列",
+      "description": "连续波浪动作",
+      "dances": [
+        {"id": 1, "repeat": 5}
+      ]
+    },
+    {
+      "id": 3,
+      "name": "派对序列",
+      "description": "活跃派对模式",
+      "dances": [
+        {"id": 3, "repeat": 3},
+        {"id": 9, "repeat": 3},
+        {"id": 4, "repeat": 2},
+        {"id": 10, "repeat": 2}
+      ]
+    }
+  ]
+}
